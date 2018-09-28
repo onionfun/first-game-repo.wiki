@@ -1,1 +1,1 @@
-![Wireframe](https://i.imgur.com/vOh21wg.jpg)Welcome to the first-game-repo wiki!
+![Wireframe](https://i.imgur.com/V2xiFJk.jpg) First wire frame on the wiki.
